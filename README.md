@@ -6,12 +6,12 @@ This repository holds the signed APKs and the user manual. The app's "Check for 
 
 ## User manual
 
-Each release from v1.41.42 on includes a PDF user manual. Open the [latest release](https://github.com/RyanR3/ATAKPilot2-Releases/releases/latest) and download `ATAKPilot2-User-Manual-v<version>.pdf` under **Assets**. The manual has the same version number as the app it describes.
+Each release from v1.41.47 on includes a PDF user manual. Open the [latest release](https://github.com/RyanR3/ATAKPilot2-Releases/releases/latest) and download `ATAKPilot2-User-Manual-v<version>.pdf` under **Assets**. The manual has the same version number as the app it describes.
 
 ## Releases
 
 - Each release is tagged `v<Major.Minor.Patch>-<shortcommit>`, for example `v1.32.0-27262df`.
-- Each release has the APK, `ATAKPilot2-v<version>-<commit>-release-minified.apk`. From v1.41.42 on, it also has the user manual, `ATAKPilot2-User-Manual-v<version>.pdf`, which may be added a little after the APK.
+- Each release has the APK, `ATAKPilot2-v<version>-<commit>-release-minified.apk`. From v1.41.47 on, it also has the user manual, `ATAKPilot2-User-Manual-v<version>.pdf`, which may be added a little after the APK.
 - The release notes list the APK's SHA-256 and the signing certificate.
 
 ## Verify an APK before installing
